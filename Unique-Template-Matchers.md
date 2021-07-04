@@ -1,11 +1,11 @@
-Template matchers are the most important part of the template as nuclei print results based on what we define in the matchers block of the template. Generally, weak matchers results into templates producing false-positive results and in some cases false negatives.
+The matchers block of the template is the most significant component of the template since nuclei print results based on what we define in the matchers block. Weak matchers, in general, result in templates that produce false-positive and, in some situations, false-negative outcomes.
 
-To write a nuclei template with unique matchers, we need to keep in mind that the matcher should not only detect the specific vulnerable response but also discard any random web server producing a similar response, for that we need to consider two criteria as listed below.
+To write a nuclei template with unique matchers, we must keep in mind that the matcher must not only detect the specific susceptible response but also discard any random web server sending a similar response. To do so, we must consider the following two requirements.
 
 1) **Number** of matchers to use
 2) **Type** of matchers to use
 
-**Minimum 2** matchers are sufficient to write nuclei templates. Using different types of matchers always helps to write unique matcher, i.e HTTP **status code**, **content-type**.
+To write nuclei templates, a minimum of two matchers are required. Using different types of matchers, such as HTTP **status code**, **content-type**, and **unique string** always aids in the creation of unique matchers.
 
 | Matchers DO's              | Matchers DOn'ts                  |
 | -------------------------- | ---------------------------------|
@@ -13,7 +13,7 @@ To write a nuclei template with unique matchers, we need to keep in mind that th
 | ✅ Using multiple matchers  | ❌ Using only status matcher     |
 | ✅ Using request condition  | ❌ Using input data as a matcher |
 
-**Nuclei results are as good as its matchers**, here is an example of an ideal matcher block:-
+**Nuclei outcomes are only as excellent as their matchers**, so here's an example of a ideal matcher block: -
 
 ```yaml
    # Example matcher block
