@@ -1,6 +1,6 @@
 The matchers block of the template is the most significant component of the template since nuclei print results based on what we define in the matchers block. Weak matchers, in general, result in templates that produce false-positive and, in some situations, false-negative outcomes.
 
-To write a nuclei template with unique matchers, we must keep in mind that the matcher must not only detect the specific susceptible response but also discard any random web server sending a similar response. To do so, we must consider the following two requirements.
+To write a nuclei template with unique matchers, we must keep in mind that the matcher must not only detect the specific susceptible response but also discard any random web server sending a similar response. To do so, we must consider the following requirements.
 
 1) **Number** of matchers to use
 2) **Type** of matchers to use
@@ -13,7 +13,7 @@ To write nuclei templates, a minimum of two matchers are required. Using differe
 | ✅ Using multiple matchers  | ❌ Using only status matcher     |
 | ✅ Using request condition  | ❌ Using input data as a matcher |
 
-**Nuclei outcomes are only as excellent as their matchers**, so here's an example of a ideal matcher block: -
+**Nuclei outcomes are only as excellent as their matchers**, so here's an example of an ideal matcher block: -
 
 ```yaml
    # Example matcher block
