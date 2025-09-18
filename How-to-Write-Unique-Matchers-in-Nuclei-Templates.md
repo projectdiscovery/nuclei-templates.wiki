@@ -1,5 +1,3 @@
-# How to Write Unique Matchers in Nuclei Templates
-
 ## Overview
 
 Effective matchers are crucial for accurate template execution and preventing false positives. This guide categorizes matchers into three types with real-world examples and best practices.
